@@ -17,6 +17,5 @@ target_link_libraries(breeze_shooter
     PUBLIC
         ramenx
         breeze::module::models
-    PRIVATE
         robotpilots::algorithm
 )
